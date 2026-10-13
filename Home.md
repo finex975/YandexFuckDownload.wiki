@@ -1,7 +1,12 @@
-# 🎵 Yandex Music Downloader — Wiki
+<div align="center">
 
-Добро пожаловать в вики проекта **Yandex Music Downloader**!
-Здесь собрана вся документация: инструкции, ответы на вопросы и советы по устранению неполадок.
+<img src="https://github.com/finex975/YandexFuckDownload/raw/main/screenshots/icon.png" width="100" alt="Yandex Fuck Downloader"/>
+
+# Yandex Music Downloader — Wiki
+
+</div>
+
+Добро пожаловать в вики проекта **Yandex Music Downloader**! Здесь собрана вся документация: инструкции, ответы на вопросы и советы по устранению неполадок.
 
 ---
 
@@ -16,6 +21,7 @@
 | **[💻 Разработка](Разработка)** | Для тех, кто хочет внести вклад |
 | **[🤖 Android-версия](Android-версия)** | Информация о мобильной версии |
 | **[📄 Лицензия](Лицензия)** | Юридическая информация |
+
 ---
 
 ## ✨ Возможности
