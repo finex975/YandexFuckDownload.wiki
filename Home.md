@@ -2,11 +2,11 @@
 
 <img src="https://github.com/finex975/YandexFuckDownload/raw/main/screenshots/icon.png" width="100" alt="Yandex Fuck Downloader"/>
 
-# Yandex Music Downloader — Wiki
+# YandexFuckDownloader — Wiki
 
 </div>
 
-Добро пожаловать в вики проекта **Yandex Music Downloader**! Здесь собрана вся документация: инструкции, ответы на вопросы и советы по устранению неполадок.
+Добро пожаловать в вики проекта **YandexFuckDownloader**! Здесь собрана вся документация: инструкции, ответы на вопросы и советы по устранению неполадок.
 
 ---
 
