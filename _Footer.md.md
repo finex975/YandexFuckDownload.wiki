@@ -14,9 +14,7 @@
 <a href="https://ko-fi.com/finex_studio">
 <img src="https://img.shields.io/badge/Ko--fi-Support-ff5e5b?style=for-the-badge&logo=ko-fi&logoColor=white" alt="Ko-fi"/>
 </a>
-
 <br><br>
-
 **YANDEXFUCKDOWNLOADER** · `v1.2.1` · `Python 3.9+`
 
 <sub>Made with ❤️ by <a href="https://github.com/finex975"><b>FinexStudio</b></a> · © 2026</sub>
